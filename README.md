@@ -61,7 +61,6 @@ O tutorial termina quando o Mario bate no cano. A partir daí, eu acrescentei:
 - Ouvir eventos de **teclado** e de **toque** (`keydown` e `pointerdown`)
 - Tocar e pausar **áudios** com a classe `Audio`
 - Guardar o recorde no navegador com `localStorage`
-- Publicar um site com o GitHub Pages
 
 ## 🙏 Créditos
 
