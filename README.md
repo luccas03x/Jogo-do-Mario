@@ -14,7 +14,7 @@
 
 ## 📌 Sobre
 
-Esse é um jogo feito só com HTML, CSS e JavaScript, sem nenhuma biblioteca. Fiz ele seguindo o tutorial do canal [Manual do Dev](https://www.youtube.com/@ManualdoDev) no YouTube, [Como criar um jogo SIMPLES usando JavaScript e HTML](https://www.youtube.com/watch?v=r9buAwVBDhA), e depois fui acrescentando coisas: tela inicial, sons, placar e botão de reiniciar.
+Esse é um jogo feito só com HTML, CSS e JavaScript, sem nenhuma biblioteca. Fiz ele seguindo o tutorial do canal [Manual do Dev](https://www.youtube.com/@ManualdoDev) no YouTube, [Como criar um jogo SIMPLES usando JavaScript e HTML](https://www.youtube.com/watch?v=r9buAwVBDhA), e depois fui acrescentando coisas que não tinham no vídeo.
 
 Como jogar:
 
@@ -24,13 +24,24 @@ Como jogar:
 
 ## ✨ Funcionalidades
 
-- **Tela inicial** com o logo do Mario e as instruções de como jogar.
-- **Placar:** você ganha 1 ponto a cada cano que passa.
-- **Recorde salvo** no navegador com `localStorage`, então ele continua lá quando você volta.
-- **Tela de Game Over** com a pontuação da partida e botão de **Reiniciar**.
-- **Sons:** música tema durante o jogo e som de Game Over.
-- **Funciona no celular:** dá para pular tocando na tela.
+- **Pulo do Mario** com animação feita em CSS.
+- **Canos** vindo sem parar na direção do Mario.
+- **Colisão:** se o Mario bater no cano, o jogo para na hora.
 - **Nuvens animadas** passando no fundo.
+
+## ➕ O que eu acrescentei
+
+O tutorial termina quando o Mario bate no cano. A partir daí, eu acrescentei:
+
+- **Tela inicial** com o logo do Mario, o botão **Iniciar** e as instruções de como jogar.
+- **Tela de Game Over** mostrando a pontuação da partida.
+- **Botão de Reiniciar**, que também funciona com a tecla `Enter`.
+- **Pontuação:** 1 ponto a cada cano que o Mario passa.
+- **Recorde** salvo no navegador com `localStorage`, que continua lá quando você volta.
+- **Sons:** música tema em loop durante o jogo e som de Game Over.
+- **Controles no celular:** dá para pular tocando na tela.
+- **Pulo com `↑`** além do `Espaço`, sem deixar a página rolar.
+- **Correções:** o Mario não pula mais antes do jogo começar nem dá pulo duplo no ar.
 
 ## 🛠️ Tecnologias
 
@@ -57,11 +68,3 @@ Como jogar:
 Projeto base criado pelo canal [**Manual do Dev**](https://www.youtube.com/@ManualdoDev), no vídeo [Como criar um jogo SIMPLES usando JavaScript e HTML | JavaScript para iniciantes](https://www.youtube.com/watch?v=r9buAwVBDhA). Valeu pelo tutorial! 💚
 
 Mario, o logo e as músicas pertencem à **Nintendo**. Esse é um projeto de estudo, sem fins comerciais.
-
-## 📫 Contato
-
-Feito por **Luccas Andrade**.
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/luccas-alberto-geraldes-andrade-983828230/)
-[![Portfólio](https://img.shields.io/badge/Portfólio-8257E5?style=for-the-badge&logo=githubpages&logoColor=white)](https://luccas03x.github.io/Portfolio/)
-[![E-mail](https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=luccas0303@gmail.com)
