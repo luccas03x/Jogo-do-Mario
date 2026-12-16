@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Jogo do Mario feito com HTML, CSS e JavaScript: pule os canos e faça a maior pontuação.">
+    <title>Jogo do Mario</title>
+    <link rel="icon" href="assets/img/mario.gif">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="game" id="game">
+        <div class="score">
+            <span>Pontos: <strong id="score">0</strong></span>
+            <span>Recorde: <strong id="record">0</strong></span>
+        </div>
+
+        <img class="clouds" src="assets/img/clouds.png" alt="">
+        <img class="mario" src="assets/img/mario.gif" alt="Mario">
+        <img class="pipe" src="assets/img/pipe.png" alt="Cano">
+
+        <section class="screen start-screen" id="start-screen">
+            <img class="logo" src="assets/img/mario-logo.png" alt="Super Mario">
+            <button class="btn" id="start-button" type="button">Iniciar</button>
+            <p class="tip">Pule com <kbd>Espaço</kbd>, <kbd>↑</kbd> ou tocando na tela</p>
+        </section>
+
+        <section class="screen game-over-screen" id="game-over-screen">
+            <h1>Game Over</h1>
+            <p class="final-score">Você fez <strong id="final-score">0</strong> pontos</p>
+            <button class="btn" id="restart-button" type="button">Reiniciar</button>
+            <p class="tip">ou aperte <kbd>Enter</kbd></p>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
