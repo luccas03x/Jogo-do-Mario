@@ -64,6 +64,4 @@ O tutorial termina quando o Mario bate no cano. A partir daí, eu acrescentei:
 
 ## 🙏 Créditos
 
-Projeto base criado pelo canal [**Manual do Dev**](https://www.youtube.com/@ManualdoDev), no vídeo [Como criar um jogo SIMPLES usando JavaScript e HTML | JavaScript para iniciantes](https://www.youtube.com/watch?v=r9buAwVBDhA).
-
-Mario, o logo e as músicas pertencem à **Nintendo**. Esse é um projeto de estudo, sem fins comerciais.
+Mario, o logo e as músicas pertencem à **Nintendo**. Esse é um projeto de estudo base criado pelo canal [**Manual do Dev**](https://www.youtube.com/@ManualdoDev), no vídeo [Como criar um jogo SIMPLES usando JavaScript e HTML | JavaScript para iniciantes](https://www.youtube.com/watch?v=r9buAwVBDhA).
