@@ -29,6 +29,14 @@ Como jogar:
 - **Colisão:** se o Mario bater no cano, o jogo para na hora.
 - **Nuvens animadas** passando no fundo.
 
+## 🛠️ Tecnologias
+
+- HTML
+- CSS
+- JavaScript
+- Git e GitHub
+- GitHub Pages (hospedagem)
+
 ## ➕ O que eu acrescentei
 
 O tutorial termina quando o Mario bate no cano. A partir daí, eu acrescentei:
@@ -42,14 +50,6 @@ O tutorial termina quando o Mario bate no cano. A partir daí, eu acrescentei:
 - **Controles no celular:** dá para pular tocando na tela.
 - **Pulo com `↑`** além do `Espaço`, sem deixar a página rolar.
 - **Correções:** o Mario não pula mais antes do jogo começar nem dá pulo duplo no ar.
-
-## 🛠️ Tecnologias
-
-- HTML
-- CSS
-- JavaScript
-- Git e GitHub
-- GitHub Pages (hospedagem)
 
 ## 🧠 O que eu aprendi
 
